@@ -1,0 +1,7 @@
+{
+  "name": "AB Polytechnic College",
+  "description": "Official web portal for AB Polytechnic College (abpolytech.edu.et). Skill-based education for Ethiopia's industrial future.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
